@@ -131,7 +131,7 @@ class Day extends Component {
 
     if (this.props.marking) {
       containerStyle.push({
-        borderRadius: 12,
+        borderRadius: 17,
       });
 
       const flags = this.markingStyle;
@@ -151,8 +151,6 @@ class Day extends Component {
       if (flags.startingDay && !flags.endingDay) {
         leftFillerStyle = {
           backgroundColor: this.theme.calendarBackground,
-          borderTopLeftRadius: 12,
-          borderBottomLeftRadius: 12,
         };
         rightFillerStyle = {
           backgroundColor: flags.startingDay.color,
@@ -178,8 +176,6 @@ class Day extends Component {
       } else if (flags.endingDay && flags.startingDay) {
         rightFillerStyle = {
           backgroundColor: this.theme.calendarBackground,
-          borderTopRightRadius: 12,
-          borderBottomRightRadius: 12,
         };
         leftFillerStyle = {
           backgroundColor: this.theme.calendarBackground,
